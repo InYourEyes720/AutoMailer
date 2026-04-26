@@ -71,7 +71,7 @@ pip install pandas openpyxl
 ```python
 SENDER_EMAIL = "your_email@gmail.com"
 SENDER_PASSWORD = "your_app_password"
-EMAIL_SUBJECT = "A TikTok collab idea that could work well for you"
+EMAIL_SUBJECT = "Collaboration Opportunity"
 ```
 
 ⚠️ Use App Password, NOT your login password
